@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendaftaran Turnamen Voli</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🏐 Pendaftaran Turnamen Voli</h1>
+
+        <form id="formPendaftaran">
+            <div class="input-group">
+                <label>Nama Tim</label>
+                <input type="text" id="namaTim" required>
+            </div>
+
+            <div class="input-group">
+                <label>Nama Ketua Tim</label>
+                <input type="text" id="ketuaTim" required>
+            </div>
+
+            <div class="input-group">
+                <label>Nomor WhatsApp</label>
+                <input type="tel" id="wa" required>
+            </div>
+
+            <div class="input-group">
+                <label>Asal Sekolah / Klub</label>
+                <input type="text" id="asal" required>
+            </div>
+
+            <div class="input-group">
+                <label>Jumlah Pemain</label>
+                <input type="number" id="jumlah" min="6" max="15" required>
+            </div>
+
+            <button type="submit">Daftar Sekarang</button>
+        </form>
+
+        <div id="hasil"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
